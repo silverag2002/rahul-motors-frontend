@@ -4,10 +4,10 @@ export const SHOP = {
   name: "Rahul Motors",
   siteUrl: "https://rahulmotors.in",
   phones: [
-    { label: "Sales", display: "+91 82401 54155", tel: "+918240154155" },
+    { label: "Sales", display: "+91 91637 44158", tel: "+919163744158" },
     { label: "Service", display: "+91 90383 94734", tel: "+919038394734" },
   ],
-  whatsapp: { display: "+91 82401 54155", raw: "918240154155" },
+  whatsapp: { display: "+91 91637 44158", raw: "919163744158" },
   email: "rahulmotors08@gmail.com",
   address: {
     line1: "38, A.J.C. Bose Road",
@@ -52,8 +52,16 @@ export function mailtoLink(subject: string, body = "") {
 }
 
 /** The message a WhatsApp button opens with. */
-export function askMessage(part?: { type: string; name: string; maker?: string | null; partNo?: string | null; id?: number; url?: string }) {
-  if (!part) return "Hello Rahul Motors, I am looking for a part.\n\nCar and model:\nPart needed:\n";
+export function askMessage(part?: {
+  type: string;
+  name: string;
+  maker?: string | null;
+  partNo?: string | null;
+  id?: number;
+  url?: string;
+}) {
+  if (!part)
+    return "Hello Rahul Motors, I am looking for a part.\n\nCar and model:\nPart needed:\n";
   const lines = [
     "Hello Rahul Motors, is this part available?",
     "",
@@ -79,7 +87,12 @@ export function askForType(typeName: string, maker?: string) {
 export const uberLink =
   "https://m.uber.com/looking?drop%5B0%5D=" +
   encodeURIComponent(
-    JSON.stringify({ latitude: SHOP.geo.lat, longitude: SHOP.geo.lng, addressLine1: SHOP.name, addressLine2: `${SHOP.address.line1}, ${SHOP.address.line2}` }),
+    JSON.stringify({
+      latitude: SHOP.geo.lat,
+      longitude: SHOP.geo.lng,
+      addressLine1: SHOP.name,
+      addressLine2: `${SHOP.address.line1}, ${SHOP.address.line2}`,
+    }),
   );
 
 /** Google Maps directions to the shop from wherever the visitor is. */
@@ -89,4 +102,20 @@ export const directionsLink = `https://www.google.com/maps/dir/?api=1&destinatio
  * Buses that stop at Mollick Bazar Crossing on A.J.C. Bose Road (same list as
  * the Hemant Motors site, plus 202). Routes change, so the page says to check.
  */
-export const BUS_ROUTES = ["21", "21/1", "45A", "45B", "202", "218", "221", "223", "227", "230", "234", "KB-21", "S-108", "S-125", "S-178"];
+export const BUS_ROUTES = [
+  "21",
+  "21/1",
+  "45A",
+  "45B",
+  "202",
+  "218",
+  "221",
+  "223",
+  "227",
+  "230",
+  "234",
+  "KB-21",
+  "S-108",
+  "S-125",
+  "S-178",
+];
