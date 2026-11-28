@@ -20,6 +20,11 @@ export const SHOP = {
   /** The shop's pin on Google Maps. */
   geo: { lat: 22.5493414, lng: 88.3621979 },
   mapsLink: "https://maps.app.goo.gl/uDs9Hsg248Akzt6G9",
+  /**
+   * Opens the "write a review" box on the shop's Google listing. Built from the
+   * listing's place id (ChIJ…), checked on 28 Nov 2026: it opens RAHUL MOTORS.
+   */
+  reviewLink: "https://search.google.com/local/writereview?placeid=ChIJPcazo0p3AjoRLhtEW0Ok_DM",
   /** Opening hours as people read them. */
   hours: [
     { days: "Monday to Saturday", time: "9 am to 9 pm" },

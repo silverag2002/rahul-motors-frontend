@@ -19,6 +19,7 @@ export default function SiteFooter({ types = [], makers = [] }: { types?: PartTy
         { href: "/#questions", label: "Questions" },
         { href: "/#visit", label: "Address and map" },
         { href: "/#reach", label: "How to reach us" },
+        { href: "/review", label: "Review us on Google" },
       ],
     },
   ].filter((c) => c.links.length);

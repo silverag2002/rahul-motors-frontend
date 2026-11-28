@@ -3,7 +3,8 @@ import { getCatalogOrEmpty } from "@/lib/catalog";
 import { makerHref, partHref, typeHref } from "@/lib/links";
 import { SHOP } from "@/lib/shop";
 
-export const revalidate = 3600;
+// As fresh as the part pages, so it never lists a part that has just gone.
+export const revalidate = 300;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const catalog = await getCatalogOrEmpty();
