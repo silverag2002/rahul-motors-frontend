@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+.github
+.claude
+.DS_Store
+*.tsbuildinfo
+Dockerfile
+deploy
