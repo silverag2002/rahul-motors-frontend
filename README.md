@@ -24,7 +24,7 @@ npm run build && npm start
 `RAHUL_MOTORS_API_URL` (or `NEXT_PUBLIC_API_URL`) points at another API; it defaults to the live public one.
 
 ## Deploy
-Pushing to `main` runs `.github/workflows/deploy.yml`: it builds the Docker image, pushes it to GitHub's registry and runs it on the shop server (49.13.61.74, with Hemant Motors and the Rahul API) as the `rahul-motors-website` container on `127.0.0.1:3103`. nginx sends rahulmotors.in and www.rahulmotors.in to it (`deploy/rahulmotors.nginx.conf`).
+Pushing to `main` runs `.github/workflows/deploy.yml`: it builds the Docker image, copies it to the shop server over SSH and runs it on the shop server (49.13.61.74, with Hemant Motors and the Rahul API) as the `rahul-motors-website` container on `127.0.0.1:3103`. nginx sends rahulmotors.in and www.rahulmotors.in to it (`deploy/rahulmotors.nginx.conf`).
 
 - Repository secret `DEPLOY_SSH_KEY`: the server's deploy private key.
 - One-time server setup: `bash deploy/setup-server.sh` (nginx site), then after DNS points at the server `bash deploy/setup-server.sh https` (certificate).

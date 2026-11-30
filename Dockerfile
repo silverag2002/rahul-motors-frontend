@@ -16,8 +16,6 @@ COPY . .
 RUN npm run build
 
 FROM node:22-alpine
-# Links the image to this repo on GitHub, so the workflow token can push and pull it.
-LABEL org.opencontainers.image.source=https://github.com/silverag2002/rahul-motors-frontend
 WORKDIR /app
 ENV NODE_ENV=production
 ENV PORT=3000
