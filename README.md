@@ -1,3 +1,5 @@
+> **Moved (2026-12-01):** this site now lives in `frontend/` of the capricontech/rahul-motors repo and deploys from there. Make changes there, not here.
+
 # Rahul Motors website (rahulmotors.in)
 
 Next.js 16 site for the shop's public parts catalogue. No prices or stock are shown; every part has a WhatsApp "ask" button.
